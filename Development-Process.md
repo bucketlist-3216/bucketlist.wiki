@@ -28,7 +28,7 @@ This environment is for our own testing during local development. If, for any re
 
 A staging environment (stage) is an exact replica of a production environment for software testing. Here we do all our QA, find any bugs and make sure that things are working as expected before deploying to production.
 Some key things to take note:
-- Automatic deployment from `master` branch is set up for staging environment. That means each time we merge from `dev -> master`, Heroku will automatically deploy the branch into our staging environment. 
+- Automatic deployment from `master` branch is set up for staging environment. That means each time we merge from `dev -> master`, Heroku will automatically deploy the `master` branch into our staging environment. 
 
 ## 4. Production Environment
 [bucketlist-mvp.herokuapp.com](https://bucketlist-mvp.herokuapp.com/)
