@@ -28,5 +28,5 @@ npm run start:back
 ```
 API queries will be called through `http://localhost:3001`
 
-Note: This is currently a project, in order to run the back-end you'll need to have the `config` files which ohlds the project's secrets. Contact any of the administrators for help. 
+Note: This is currently a private project, in order to run the back-end you'll need to have the `config` files which ohlds the project's secrets. Contact any of the administrators for help. 
 
