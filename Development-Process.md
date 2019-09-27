@@ -1,5 +1,8 @@
 # Development Process
 
+
+![image](https://user-images.githubusercontent.com/15785697/65804035-882f2300-e14e-11e9-90b8-b6dada10332d.png)
+
 ## 1. Pull Request
 - For any new feature development, bug fixes, enhancement etc, create a separate branch off the `dev` branch.
 - Create a Pull Request **pointing** to the `origin/dev` branch
