@@ -8,6 +8,8 @@
 - Create a Pull Request **pointing** to the `origin/dev` branch
 - Once the PR is reviewed ad approved, merge PR to `origin/dev`. 
 - Delete the branch after merging the PR (_We don't want to accumulate too many branch on the repo_).
+- Afterward, merge other pending PRs, if any, to resolve all merge conflicts (and make sure it still works!)
+- Once merge conflicts are resolve, merge `dev -> master`
 
 _Note: PR review and approval have been enforced for everyone (including administrators)_
 
